@@ -1,0 +1,55 @@
+{
+  "n_questions": 50,
+  "recall@5": 0.96,
+  "recall@10": 0.96,
+  "mean_precision@5": 0.192,
+  "faithfulness": {
+    "mean": 0.9667,
+    "n_included": 12,
+    "n_judge_errors_excluded": 38
+  },
+  "answer_relevancy": {
+    "mean": 0.9,
+    "n_included": 13,
+    "n_judge_errors_excluded": 37
+  },
+  "answer_correctness": {
+    "mean": 0.7583,
+    "n_included": 12,
+    "n_judge_errors_excluded": 38
+  },
+  "citation_index_validity_rate": 1.0,
+  "citation_support_rate": 0.7647,
+  "citation_support_n_cited_sentences": 17,
+  "citation_support_n_judge_errors": 1,
+  "latency_ms": {
+    "retrieval": {
+      "mean": 43.232,
+      "median": 38.427,
+      "p95": 70.126,
+      "min": 12.877,
+      "max": 159.281
+    },
+    "rerank": {
+      "mean": 147.545,
+      "median": 206.639,
+      "p95": 297.726,
+      "min": 30.907,
+      "max": 355.44
+    },
+    "generation": {
+      "mean": 2362.367,
+      "median": 120.239,
+      "p95": 7307.06,
+      "min": 101.551,
+      "max": 47557.429
+    },
+    "end_to_end": {
+      "mean": 2553.144,
+      "median": 368.014,
+      "p95": 7566.867,
+      "min": 157.844,
+      "max": 47839.249
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "results": [
+    {
+      "check": "generation",
+      "model": "openai/gpt-oss-20b",
+      "passed": true,
+      "raw_output": {
+        "answer": "The core working hours specified in the campus policy are from 9:00 AM to 4:00 PM daily [1].",
+        "is_context_sufficient": true
+      }
+    },
+    {
+      "check": "judge_json_mode",
+      "model": "openai/gpt-oss-20b",
+      "passed": true,
+      "raw_response": "{\"score\":1.0}",
+      "parsed_score": 1.0
+    },
+    {
+      "check": "citation_support_judge_shape",
+      "model": "openai/gpt-oss-20b",
+      "passed": true,
+      "raw_response": "{\"supported\":true,\"reason\":\"The cited context states the same times.\"}"
+    }
+  ]
+}

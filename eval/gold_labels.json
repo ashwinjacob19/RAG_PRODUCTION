@@ -1,0 +1,1102 @@
+[
+  {
+    "question_id": "pd-001",
+    "query": "What is the primary objective of the college Code of Conduct?",
+    "reference_answer": "The Code of Conduct outlines the ethical, academic, and behavioral standards expected from all students and stakeholders.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-1"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.538,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-16",
+    "runner_up_score": 0.154,
+    "runner_up_header": "### Grievance Redressal Cell",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-002",
+    "query": "What are the core working hours specified in the campus policy?",
+    "reference_answer": "The standard working hours for academic sessions require students to be present inside classes during designated hours.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-2"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.65,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-31",
+    "runner_up_score": 0.133,
+    "runner_up_header": "### Men toring Ratio",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-003",
+    "query": "Is biometric or manual attendance mandatory for students?",
+    "reference_answer": "Students must maintain minimum prescribed attendance levels calculated through institutional logging records.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-3"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.367,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-26",
+    "runner_up_score": 0.121,
+    "runner_up_header": "### Minimum Exam Attendance",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-004",
+    "query": "What is the institutional policy regarding political activities inside the campus?",
+    "reference_answer": "Political activities, unauthorized banners, and strikes are strictly prohibited inside the college campus premises.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-4"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.583,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-50",
+    "runner_up_score": 0.154,
+    "runner_up_header": "### Canteen Financial Logs",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-005",
+    "query": "What disciplinary action is taken for property damage under the Code of Conduct?",
+    "reference_answer": "Any damage caused to institutional property will attract strict financial penalties and suspension based on inquiry.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-5"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.429,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-39",
+    "runner_up_score": 0.1,
+    "runner_up_header": "### Financial Audits",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-006",
+    "query": "What facilities are provided to Divyangjan students under the institutional policy?",
+    "reference_answer": "The institution provides ramp access, specialized restrooms, and structural infrastructure modifications for differently-abled individuals.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-6"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.448,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-19",
+    "runner_up_score": 0.12,
+    "runner_up_header": "### Final Arbitrati on Authority",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-007",
+    "query": "Are screen-reading software facilities available for visually impaired students?",
+    "reference_answer": "Yes, IT-enabled support centers provide screen readers and accessible learning materials under the Divyangjan assistance protocol.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-7"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.577,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-10",
+    "runner_up_score": 0.133,
+    "runner_up_header": "### Financial Support & Concessi ons",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-008",
+    "query": "What is the policy regarding scribes during university examinations?",
+    "reference_answer": "Eligible differently-abled students are granted permission to use scribes along with compensatory extra time during examinations.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-8"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.387,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-26",
+    "runner_up_score": 0.108,
+    "runner_up_header": "### Minimum Exam Attendance",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-009",
+    "query": "Who monitors the implementation of the Divyangjan welfare guidelines?",
+    "reference_answer": "The Internal Quality Assurance Cell (IQAC) along with the infrastructure committee ensures compliance with accessibility rules.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-9"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.52,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-0",
+    "runner_up_score": 0.125,
+    "runner_up_header": "# Instituti onal Policy and Compliance Manual",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-010",
+    "query": "Does the college offer fee concessions or scholarships for differently-abled students?",
+    "reference_answer": "Welfare-driven financial aids and assistive device support mechanisms are provisioned under specific student assistance schemes.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-10"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.417,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-7",
+    "runner_up_score": 0.108,
+    "runner_up_header": "### Screen-Reading Software",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-011",
+    "query": "What is the penalty for a student found guilty of ragging on campus?",
+    "reference_answer": "Ragging is a criminal offense leading to immediate expulsion, suspension, and forwarding of the case to local police authorities.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-11"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.522,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-12",
+    "runner_up_score": 0.154,
+    "runner_up_header": "### Anti-Ragging Committee Leadership",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-012",
+    "query": "Who heads the institutional Anti-Ragging Committee?",
+    "reference_answer": "The Principal heads the Anti-Ragging Committee along with faculty representatives, civil administration, and police officials.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-12"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.722,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-48",
+    "runner_up_score": 0.143,
+    "runner_up_header": "### Operati onal Audit",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-013",
+    "query": "How can a victim lodge an anonymous complaint against ragging?",
+    "reference_answer": "Complaints can be dropped into dedicated anti-ragging boxes, reported to squad members, or submitted via the institutional portal.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-13"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.538,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-15",
+    "runner_up_score": 0.108,
+    "runner_up_header": "### Squad Duties",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-014",
+    "query": "Are affidavits regarding anti-ragging mandatory during admission?",
+    "reference_answer": "Yes, both students and parents must sign and execute statutory anti-ragging affidavits at the time of enrollment.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-14"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.583,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-12",
+    "runner_up_score": 0.148,
+    "runner_up_header": "### Anti-Ragging Committee Leadership",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-015",
+    "query": "What are the duties of the anti-ragging squad?",
+    "reference_answer": "The squad conducts surprise raids across hostels, canteens, and recreational areas to prevent any behavioral misconduct.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-15"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.429,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-45",
+    "runner_up_score": 0.087,
+    "runner_up_header": "### Financial Review",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-016",
+    "query": "What is the function of the Grievance Redressal Cell?",
+    "reference_answer": "The cell evaluates academic, financial, or administrative complaints raised by students to ensure a fair and timely resolution.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-16"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.765,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-45",
+    "runner_up_score": 0.143,
+    "runner_up_header": "### Financial Review",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-017",
+    "query": "Within how many days must a student grievance be processed?",
+    "reference_answer": "Grievances must be investigated and resolved within the stipulated statutory timeline specified by the committee router.",
+    "question_type": "requires_specific_detail",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-17"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.522,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-22",
+    "runner_up_score": 0.125,
+    "runner_up_header": "### Lab Infrastructure Maintenance",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-018",
+    "query": "Can parents directly approach the grievance redressal cell?",
+    "reference_answer": "Parents can submit structural feedback or appeals during designated open hours or scheduled PTA review meets.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-18"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.452,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-2",
+    "runner_up_score": 0.1,
+    "runner_up_header": "### Core Working Hours",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-019",
+    "query": "Who is the final authority for appellate redressal inside the college?",
+    "reference_answer": "The Governing Body and the Principal hold the absolute authority for final arbitration on unresolved disputes.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-19"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-19"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.857,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-12",
+    "runner_up_score": 0.115,
+    "runner_up_header": "### Anti-Ragging Committee Leadership",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-020",
+    "query": "What mechanisms exist to handle cases of sexual harassment?",
+    "reference_answer": "The Internal Complaints Committee (ICC) handles all complaints under strict confidentiality matching the POSH framework standards.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-20"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.542,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-1",
+    "runner_up_score": 0.111,
+    "runner_up_header": "### Primary Objective",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-021",
+    "query": "What are the rules regarding campus Wi-Fi network utilization?",
+    "reference_answer": "The institutional Wi-Fi network must strictly be utilized for academic purposes; accessing restricted or unauthorized portals is banned.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-21"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.542,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-23",
+    "runner_up_score": 0.1,
+    "runner_up_header": "### Software Whitelist Policy",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-022",
+    "query": "Who manages the maintenance allocations for lab infrastructures?",
+    "reference_answer": "The Infrastructure and Maintenance Committee evaluates resource conditions and coordinates annual repair workflows.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-22"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.733,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-9",
+    "runner_up_score": 0.125,
+    "runner_up_header": "### Welfare Implementati on Moni toring",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-023",
+    "query": "Is unauthorized software installation allowed on laboratory systems?",
+    "reference_answer": "No, any software injection outside the designated IT supervisor whitelist is tracked as a security breach.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-23"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.5,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-43",
+    "runner_up_score": 0.105,
+    "runner_up_header": "### Budget Preparati on",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-024",
+    "query": "How are hardware lifecycle replacements handled under the IT policy?",
+    "reference_answer": "Outdated equipment undergoes scheduled audit classification, asset decommissioning, and structured e-waste management disposal.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-24"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.579,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-44",
+    "runner_up_score": 0.087,
+    "runner_up_header": "### Food Waste Disposal",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-025",
+    "query": "What security tracking measures are applied to monitor digital systems?",
+    "reference_answer": "Network traffic logging, firewall security rule configurations, and centralized domain access controllers are active.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-25"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.48,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-21",
+    "runner_up_score": 0.088,
+    "runner_up_header": "### Wi-Fi Network Utilizati on",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-026",
+    "query": "What is the minimum attendance requirement to sit for university examinations?",
+    "reference_answer": "Students must achieve a strict minimum of 75% attendance across courses to be certified eligible for university exams.",
+    "question_type": "requires_specific_detail",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-26"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.52,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-3",
+    "runner_up_score": 0.105,
+    "runner_up_header": "### Attendance Tracking",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-027",
+    "query": "How are internal assessment marks computed under the exam policy?",
+    "reference_answer": "Internal evaluations fuse weightage components spanning periodic test scores, descriptive assignments, and session attendance metrics.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-27"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.522,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-37",
+    "runner_up_score": 0.071,
+    "runner_up_header": "### Selecti on Audits",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-028",
+    "query": "What happens if a student misses an internal exam due to medical emergencies?",
+    "reference_answer": "On submission of validated medical certificates, the department provisions specific re-test validation cycles.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-28"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.364,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-26",
+    "runner_up_score": 0.091,
+    "runner_up_header": "### Minimum Exam Attendance",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-029",
+    "query": "What is the penalty for adopting malpractices during examinations?",
+    "reference_answer": "Malpractice leads to automatic cancellation of the paper, barring from subsequent exams, and forwarding to the university disciplinary board.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-29"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.684,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-41",
+    "runner_up_score": 0.111,
+    "runner_up_header": "### Waste Segregati on",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-030",
+    "query": "Who oversees the secure storage and printing of evaluation sheets?",
+    "reference_answer": "The Chief Superintendent of Examinations along with the designated exam cell controllers secures confidential materials.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-30"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.29,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-35",
+    "runner_up_score": 0.125,
+    "runner_up_header": "### Soft Skills Training",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-031",
+    "query": "What is the structural ratio configuration of the Mentoring Policy?",
+    "reference_answer": "A specified cluster of students is assigned to a dedicated faculty mentor to monitor psychological and academic progress.",
+    "question_type": "requires_specific_detail",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-31"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.455,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-16",
+    "runner_up_score": 0.12,
+    "runner_up_header": "### Grievance Redressal Cell",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-032",
+    "query": "How frequently must a faculty mentor conduct tracking sessions?",
+    "reference_answer": "Mentors must execute tracking checkpoints periodically each semester, maintaining updated student metric ledgers.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-32"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.632,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-47",
+    "runner_up_score": 0.087,
+    "runner_up_header": "### Semester Stock Take",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-033",
+    "query": "What eligibility parameters are tracked by the Placement Cell?",
+    "reference_answer": "The placement node maps cgpa cutoffs, active backlog tracking counts, and professional skill metrics.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-33"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.632,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-37",
+    "runner_up_score": 0.16,
+    "runner_up_header": "### Selecti on Audits",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-034",
+    "query": "Are internship certificates mandatory for placement registration?",
+    "reference_answer": "Yes, completing designated industrial training workflows is prerequisite to entering recruitment drives.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-34"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.476,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-14",
+    "runner_up_score": 0.065,
+    "runner_up_header": "### Statu tory Affidavits",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-035",
+    "query": "Who coordinates training sessions for soft skill developments?",
+    "reference_answer": "The Placement Cell collaborates with specialized training vendors to execute corporate alignment workshops.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-35"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.857,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-33",
+    "runner_up_score": 0.115,
+    "runner_up_header": "### Placement Cell Eligibility",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-036",
+    "query": "What is the focus of the Vincent De Paul assistance scheme?",
+    "reference_answer": "The scheme targets socio-economically vulnerable student groups to provision educational subsidies and resource distributions.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-36"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.435,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-22",
+    "runner_up_score": 0.12,
+    "runner_up_header": "### Lab Infrastructure Maintenance",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-037",
+    "query": "How are candidates selected for the Student Assistance Scheme?",
+    "reference_answer": "An income transparency audit and family tracking metrics are verified by the welfare evaluation board.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-37"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.75,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-33",
+    "runner_up_score": 0.154,
+    "runner_up_header": "### Placement Cell Eligibility",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-038",
+    "query": "What endowment parameters govern specific academic awards?",
+    "reference_answer": "Endowment allocations are locked to track top-ranking students across specific academic domain concentrations.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-38"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.647,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-21",
+    "runner_up_score": 0.091,
+    "runner_up_header": "### Wi-Fi Network Utilizati on",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-039",
+    "query": "Are student welfare finances externally audited?",
+    "reference_answer": "Yes, all institutional fund management flows undergo strict regulatory oversight and external auditing checks annually.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-39"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-39"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.619,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-20",
+    "runner_up_score": 0.118,
+    "runner_up_header": "### Sexual Harassment Redressal & ICC",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-040",
+    "query": "Can a student avail multiple institutional scholarships simultaneously?",
+    "reference_answer": "No, policy parameters prohibit stacking multiple internal financial aids to guarantee fair distribution of welfare funds.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-40"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.75,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-16",
+    "runner_up_score": 0.074,
+    "runner_up_header": "### Grievance Redressal Cell",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-041",
+    "query": "How is plastic and paper waste of the canteen handled according to the policy?",
+    "reference_answer": "The paper & plastic wastes of the canteen are separately segregated and handed over to Kudumbasree workers.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-41"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.867,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-44",
+    "runner_up_score": 0.19,
+    "runner_up_header": "### Food Waste Disposal",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-042",
+    "query": "Where is the kitchen water from the canteen utilized?",
+    "reference_answer": "The kitchen water collected is used to water the college vegetable garden.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-42"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.8,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-44",
+    "runner_up_score": 0.111,
+    "runner_up_header": "### Food Waste Disposal",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-043",
+    "query": "Who holds the responsibility to prepare the annual budget of the canteen?",
+    "reference_answer": "The canteen supervisor is responsible for preparing the annual budget.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-43"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.636,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-47",
+    "runner_up_score": 0.176,
+    "runner_up_header": "### Semester Stock Take",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-044",
+    "query": "What happens to the food wastes generated from the canteen?",
+    "reference_answer": "The food wastes from the canteen are fed to the biogas plant of the college.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-44"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.833,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-41",
+    "runner_up_score": 0.19,
+    "runner_up_header": "### Waste Segregati on",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-045",
+    "query": "Who reviews the canteen expenditures and cash flow, and how often?",
+    "reference_answer": "The Bursar is to review expenditure and cash flow once a term.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-45"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-45"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.9,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-19",
+    "runner_up_score": 0.1,
+    "runner_up_header": "### Final Arbitrati on Authority",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-046",
+    "query": "What are the allowed payment methods at the college canteen?",
+    "reference_answer": "Payment can be done either as cash or via Google Pay.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-46"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.636,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-13",
+    "runner_up_score": 0.067,
+    "runner_up_header": "### Complaint Ingress Channels",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-047",
+    "query": "How frequently is a stock take performed by the canteen supervisor?",
+    "reference_answer": "The canteen supervisor will perform a stock take at the end of each semester.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-47"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.692,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-43",
+    "runner_up_score": 0.176,
+    "runner_up_header": "### Budget Preparati on",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-048",
+    "query": "Who performs the operational audit of the canteen?",
+    "reference_answer": "The canteen supervisor along with the canteen committee members perform the audit using profit and loss statements.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-48"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.632,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-12",
+    "runner_up_score": 0.154,
+    "runner_up_header": "### Anti-Ragging Committee Leadership",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-049",
+    "query": "What happens to the money from the canteen at the close of trading each day?",
+    "reference_answer": "All money from the canteen will be counted and signed for by two people at the close of trading each day.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-49"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.75,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-47",
+    "runner_up_score": 0.167,
+    "runner_up_header": "### Semester Stock Take",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  },
+  {
+    "question_id": "pd-050",
+    "query": "What system is used to log the financial records of the canteen?",
+    "reference_answer": "Accurate records are to be kept of money received and expended by way of the college's financial data package.",
+    "question_type": "single_document_factual",
+    "mapping_confidence": "verified",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50"
+    ],
+    "old_gold_chunk_ids_pre_remap": [
+      "8d5d03bd-6c12-4fc3-bf31-8842791291f8-markdown-50"
+    ],
+    "mapping_method": "lexical_overlap_candidate",
+    "match_score": 0.765,
+    "runner_up_chunk_id": "3afe6fc7-cffc-4395-a66c-70e64542e46a-markdown-45",
+    "runner_up_score": 0.143,
+    "runner_up_header": "### Financial Review",
+    "reviewed_by": "user",
+    "review_notes": "",
+    "remapped_from_master_at_utc": "2026-08-25T21:06:56.792278+00:00",
+    "remap_source_manifest": "/Users/ashwin19/Downloads/RAG-Pipeline-with-Hybrid-Search-Over-Internal-Docs 2/eval/eval_index/chunk_manifest.json"
+  }
+]

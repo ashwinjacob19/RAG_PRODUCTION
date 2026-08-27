@@ -1,0 +1,2951 @@
+[
+  {
+    "question_id": "pd-001",
+    "query": "What is the primary objective of the college Code of Conduct?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "The primary objective of the college Code of Conduct is to outline the ethical, academic, and behavioral standards expected from all students and stakeholders, serving as a regulatory framework to maintain institutional integrity and harmony [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 0.95,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.95,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "The primary objective of the college Code of Conduct is to outline the ethical, academic, and behavioral standards expected from all students and stakeholders, serving as a regulatory framework to maintain institutional integrity and harmony [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text directly states the same objective and purpose.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 159.281,
+    "rerank_latency_ms": 355.44,
+    "generation_latency_ms": 1041.794,
+    "end_to_end_latency_ms": 1556.515
+  },
+  {
+    "question_id": "pd-002",
+    "query": "What are the core working hours specified in the campus policy?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "The core working hours specified in the campus policy are from 9:00 AM to 4:00 PM daily [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 1.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.4,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "The core working hours specified in the campus policy are from 9:00 AM to 4:00 PM daily [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The context states academic sessions run from 9:00 AM to 4:00 PM daily, matching the claim.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 23.715,
+    "rerank_latency_ms": 219.26,
+    "generation_latency_ms": 737.273,
+    "end_to_end_latency_ms": 980.248
+  },
+  {
+    "question_id": "pd-003",
+    "query": "Is biometric or manual attendance mandatory for students?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Yes, biometric or manual attendance is mandatory for students to maintain prescribed attendance levels [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 1.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.9,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "Yes, biometric or manual attendance is mandatory for students to maintain prescribed attendance levels [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The context states that attendance is mandatory and that biometric or manual log registers are used to track entry and exit, supporting the claim.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 43.683,
+    "rerank_latency_ms": 45.692,
+    "generation_latency_ms": 1103.11,
+    "end_to_end_latency_ms": 1192.486
+  },
+  {
+    "question_id": "pd-004",
+    "query": "What is the institutional policy regarding political activities inside the campus?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "The institutional policy strictly prohibits political activities, unauthorized banners, and strikes within campus premises; any unauthorized political protest or unapproved signage triggers immediate disciplinary inquiry [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 0.95,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.95,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "The institutional policy strictly prohibits political activities, unauthorized banners, and strikes within campus premises; any unauthorized political protest or unapproved signage triggers immediate disciplinary inquiry [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text explicitly states the prohibition and disciplinary inquiry.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 36.675,
+    "rerank_latency_ms": 214.282,
+    "generation_latency_ms": 7465.312,
+    "end_to_end_latency_ms": 7716.269
+  },
+  {
+    "question_id": "pd-005",
+    "query": "What disciplinary action is taken for property damage under the Code of Conduct?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Property damage results in strict financial penalties and suspension based on inquiry, with repair or replacement costs recovered from the offending students [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 0.95,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 1.0,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "Property damage results in strict financial penalties and suspension based on inquiry, with repair or replacement costs recovered from the offending students [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text states strict penalties, suspension, and recovery of repair costs from offending students.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 33.023,
+    "rerank_latency_ms": 230.913,
+    "generation_latency_ms": 6207.341,
+    "end_to_end_latency_ms": 6471.278
+  },
+  {
+    "question_id": "pd-006",
+    "query": "What facilities are provided to Divyangjan students under the institutional policy?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Screen readers and accessible learning materials are provided to visually impaired students under the Divyangjan assistance protocol [1]. The IQAC and infrastructure committee conduct bi-annual reviews to ensure compliance with accessibility rules [2]. The institutional policy manual outlines these provisions and guidelines for operations and infrastructure management [3]. Financial aids, assistive device support, fee concessions, and scholarships are offered on a case\u2011by\u2011case basis for differently\u2011abled students [4]. Additionally, the Vincent De Paul scheme offers educational subsidies and resource distribution to socio\u2011economically vulnerable student groups, including Divyangjan students [5].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32"
+    ],
+    "hit@5": false,
+    "hit@10": false,
+    "precision@5": 0.0,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6563, Requested 1501. Please try again in 480ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.95,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "Screen readers and accessible learning materials are provided to visually impaired students under the Divyangjan assistance protocol [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The context explicitly states that screen readers and accessible learning materials are provided under the Divyangjan assistance protocol for visually impaired students.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+            }
+          ],
+          "claim_supported": true
+        },
+        {
+          "sentence": "The IQAC and infrastructure committee conduct bi-annual reviews to ensure compliance with accessibility rules [2].",
+          "cited_indices": [
+            2
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text states that IQAC and the infrastructure committee conduct bi-annual reviews to ensure compliance with accessibility rules.",
+              "index": 2,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+            }
+          ],
+          "claim_supported": true
+        },
+        {
+          "sentence": "The institutional policy manual outlines these provisions and guidelines for operations and infrastructure management [3].",
+          "cited_indices": [
+            3
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text states the manual contains guidelines for operations and infrastructure management, matching the claim.",
+              "index": 3,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+            }
+          ],
+          "claim_supported": true
+        },
+        {
+          "sentence": "Financial aids, assistive device support, fee concessions, and scholarships are offered on a case\u2011by\u2011case basis for differently\u2011abled students [4].",
+          "cited_indices": [
+            4
+          ],
+          "per_citation": [
+            {
+              "supported": false,
+              "reason": "The context only confirms fee concessions are case\u2011by\u2011case, not scholarships.",
+              "index": 4,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10"
+            }
+          ],
+          "claim_supported": false
+        },
+        {
+          "sentence": "Additionally, the Vincent De Paul scheme offers educational subsidies and resource distribution to socio\u2011economically vulnerable student groups, including Divyangjan students [5].",
+          "cited_indices": [
+            5
+          ],
+          "per_citation": [
+            {
+              "supported": false,
+              "reason": "The context mentions subsidies for socio\u2011economically vulnerable groups but does not specify Divyangjan students.",
+              "index": 5,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36"
+            }
+          ],
+          "claim_supported": false
+        }
+      ],
+      "n_cited_sentences": 5,
+      "n_supported_sentences": 3,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 48.328,
+    "rerank_latency_ms": 223.769,
+    "generation_latency_ms": 3852.396,
+    "end_to_end_latency_ms": 4124.492
+  },
+  {
+    "question_id": "pd-007",
+    "query": "Are screen-reading software facilities available for visually impaired students?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Yes, screen-reading software facilities are available for visually impaired students, as IT-enabled support centers provide screen readers and accessible learning materials under the Divyangjan assistance protocol [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 0.95,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 1.0,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "Yes, screen-reading software facilities are available for visually impaired students, as IT-enabled support centers provide screen readers and accessible learning materials under the Divyangjan assistance protocol [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The context confirms that IT-enabled support centers provide screen readers and accessible materials under the Divyangjan assistance protocol for visually impaired students.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 63.377,
+    "rerank_latency_ms": 51.441,
+    "generation_latency_ms": 4640.231,
+    "end_to_end_latency_ms": 4755.049
+  },
+  {
+    "question_id": "pd-008",
+    "query": "What is the policy regarding scribes during university examinations?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Eligible differently-abled students are granted permission to use scribes along with compensatory extra time during examinations. A request must be submitted to the Controller of Examinations at least 7 days prior [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 0.95,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 1.0,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "A request must be submitted to the Controller of Examinations at least 7 days prior [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text explicitly states the requirement.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 55.467,
+    "rerank_latency_ms": 221.012,
+    "generation_latency_ms": 929.133,
+    "end_to_end_latency_ms": 1205.611
+  },
+  {
+    "question_id": "pd-009",
+    "query": "Who monitors the implementation of the Divyangjan welfare guidelines?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "The Internal Quality Assurance Cell (IQAC) along with the infrastructure committee monitors the implementation of the Divyangjan welfare guidelines [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.6,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 1.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 1.0,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "The Internal Quality Assurance Cell (IQAC) along with the infrastructure committee monitors the implementation of the Divyangjan welfare guidelines [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The context states that IQAC and the infrastructure committee ensure compliance with accessibility rules, which aligns with monitoring the implementation of Divyangjan welfare guidelines.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 73.483,
+    "rerank_latency_ms": 54.031,
+    "generation_latency_ms": 3631.48,
+    "end_to_end_latency_ms": 3758.994
+  },
+  {
+    "question_id": "pd-010",
+    "query": "Does the college offer fee concessions or scholarships for differently-abled students?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Yes, the college offers fee concessions and scholarships for differently\u2011abled students on a case\u2011by\u2011case basis [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 1.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.4,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "Yes, the college offers fee concessions and scholarships for differently\u2011abled students on a case\u2011by\u2011case basis [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": false,
+              "reason": "The context only confirms fee concessions on a case\u2011by\u2011case basis, not scholarships.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10"
+            }
+          ],
+          "claim_supported": false
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 55.076,
+    "rerank_latency_ms": 49.085,
+    "generation_latency_ms": 5080.845,
+    "end_to_end_latency_ms": 5185.006
+  },
+  {
+    "question_id": "pd-011",
+    "query": "What is the penalty for a student found guilty of ragging on campus?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "A student found guilty of ragging faces immediate expulsion, suspension, and the case is forwarded to local police authorities [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 1.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 1.0,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "A student found guilty of ragging faces immediate expulsion, suspension, and the case is forwarded to local police authorities [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The cited text states that ragging leads to immediate expulsion, suspension, and forwarding the case to local police authorities.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 36.101,
+    "rerank_latency_ms": 230.409,
+    "generation_latency_ms": 3129.469,
+    "end_to_end_latency_ms": 3395.978
+  },
+  {
+    "question_id": "pd-012",
+    "query": "Who heads the institutional Anti-Ragging Committee?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "The Principal heads the Anti-Ragging Committee [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-19"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 1.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.5,
+    "answer_correctness_judge_error": null,
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "The Principal heads the Anti-Ragging Committee [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": true,
+              "reason": "The context explicitly states the Principal heads the Anti\u2011Ragging Committee.",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12"
+            }
+          ],
+          "claim_supported": true
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 1,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 47.56,
+    "rerank_latency_ms": 44.712,
+    "generation_latency_ms": 4126.958,
+    "end_to_end_latency_ms": 4219.23
+  },
+  {
+    "question_id": "pd-013",
+    "query": "How can a victim lodge an anonymous complaint against ragging?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "A victim can lodge an anonymous complaint by dropping it in a dedicated anti\u2011ragging box, reporting it to a squad member, or submitting it through the institutional portal [1].",
+    "is_context_sufficient": true,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 1.0,
+    "faithfulness_judge_error": null,
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199416, Requested 1025. Please try again in 3m10.512s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199383, Requested 1123. Please try again in 3m38.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": [
+        1
+      ]
+    },
+    "citation_support": {
+      "claim_results": [
+        {
+          "sentence": "A victim can lodge an anonymous complaint by dropping it in a dedicated anti\u2011ragging box, reporting it to a squad member, or submitting it through the institutional portal [1].",
+          "cited_indices": [
+            1
+          ],
+          "per_citation": [
+            {
+              "supported": null,
+              "reason": "",
+              "judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199383, Requested 1125. Please try again in 3m39.456s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+              "index": 1,
+              "chunk_id": "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13"
+            }
+          ],
+          "claim_supported": null
+        }
+      ],
+      "n_cited_sentences": 1,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 1
+    },
+    "retrieval_latency_ms": 38.917,
+    "rerank_latency_ms": 220.891,
+    "generation_latency_ms": 7307.06,
+    "end_to_end_latency_ms": 7566.867
+  },
+  {
+    "question_id": "pd-014",
+    "query": "Are affidavits regarding anti-ragging mandatory during admission?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199377, Requested 1379. Please try again in 5m26.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199377, Requested 1334. Please try again in 5m7.152s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199377, Requested 1119. Please try again in 3m34.272s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199290, Requested 1215. Please try again in 3m38.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 70.126,
+    "rerank_latency_ms": 50.462,
+    "generation_latency_ms": 310.346,
+    "end_to_end_latency_ms": 430.934
+  },
+  {
+    "question_id": "pd-015",
+    "query": "What are the duties of the anti-ragging squad?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199283, Requested 1378. Please try again in 4m45.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199283, Requested 1398. Please try again in 4m54.192s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199283, Requested 1118. Please try again in 2m53.232s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199282, Requested 1149. Please try again in 3m6.191999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 43.844,
+    "rerank_latency_ms": 238.44,
+    "generation_latency_ms": 641.823,
+    "end_to_end_latency_ms": 924.106
+  },
+  {
+    "question_id": "pd-016",
+    "query": "What is the function of the Grievance Redressal Cell?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199277, Requested 1398. Please try again in 4m51.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199277, Requested 1288. Please try again in 4m4.079999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199276, Requested 1120. Please try again in 2m51.072s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199276, Requested 1148. Please try again in 3m3.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 41.554,
+    "rerank_latency_ms": 214.574,
+    "generation_latency_ms": 101.551,
+    "end_to_end_latency_ms": 357.678
+  },
+  {
+    "question_id": "pd-017",
+    "query": "Within how many days must a student grievance be processed?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199271, Requested 1371. Please try again in 4m37.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199271, Requested 1328. Please try again in 4m18.767999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199269, Requested 1181. Please try again in 3m14.399999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199269, Requested 1146. Please try again in 2m59.28s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 37.937,
+    "rerank_latency_ms": 49.008,
+    "generation_latency_ms": 119.468,
+    "end_to_end_latency_ms": 206.413
+  },
+  {
+    "question_id": "pd-018",
+    "query": "Can parents directly approach the grievance redressal cell?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199264, Requested 1367. Please try again in 4m32.591999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199263, Requested 1390. Please try again in 4m42.096s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199263, Requested 1119. Please try again in 2m45.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199263, Requested 1146. Please try again in 2m56.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 37.527,
+    "rerank_latency_ms": 41.307,
+    "generation_latency_ms": 109.047,
+    "end_to_end_latency_ms": 187.882
+  },
+  {
+    "question_id": "pd-019",
+    "query": "Who is the final authority for appellate redressal inside the college?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-19"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199258, Requested 1338. Please try again in 4m17.471999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-19",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-19",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199257, Requested 1294. Please try again in 3m58.032s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199257, Requested 1186. Please try again in 3m11.376s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199257, Requested 1147. Please try again in 2m54.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 32.942,
+    "rerank_latency_ms": 45.171,
+    "generation_latency_ms": 106.864,
+    "end_to_end_latency_ms": 184.977
+  },
+  {
+    "question_id": "pd-020",
+    "query": "What mechanisms exist to handle cases of sexual harassment?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199251, Requested 1722. Please try again in 7m0.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-11",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-24"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199251, Requested 1616. Please try again in 6m14.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199251, Requested 1116. Please try again in 2m38.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199251, Requested 1212. Please try again in 3m20.016s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 42.804,
+    "rerank_latency_ms": 212.697,
+    "generation_latency_ms": 117.283,
+    "end_to_end_latency_ms": 372.785
+  },
+  {
+    "question_id": "pd-021",
+    "query": "What are the rules regarding campus Wi-Fi network utilization?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199245, Requested 1364. Please try again in 4m23.088s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199245, Requested 1385. Please try again in 4m32.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199244, Requested 1117. Please try again in 2m35.952s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199244, Requested 1148. Please try again in 2m49.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 34.795,
+    "rerank_latency_ms": 334.297,
+    "generation_latency_ms": 105.364,
+    "end_to_end_latency_ms": 474.456
+  },
+  {
+    "question_id": "pd-022",
+    "query": "Who manages the maintenance allocations for lab infrastructures?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199239, Requested 1328. Please try again in 4m4.944s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199239, Requested 1351. Please try again in 4m14.88s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199238, Requested 1115. Please try again in 2m32.496s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199238, Requested 1141. Please try again in 2m43.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 32.031,
+    "rerank_latency_ms": 43.14,
+    "generation_latency_ms": 108.874,
+    "end_to_end_latency_ms": 184.045
+  },
+  {
+    "question_id": "pd-023",
+    "query": "Is unauthorized software installation allowed on laboratory systems?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199233, Requested 1784. Please try again in 7m19.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-30"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-2"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199232, Requested 1743. Please try again in 7m1.2s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199232, Requested 1179. Please try again in 2m57.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199232, Requested 1145. Please try again in 2m42.864s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 31.539,
+    "rerank_latency_ms": 256.837,
+    "generation_latency_ms": 102.306,
+    "end_to_end_latency_ms": 390.681
+  },
+  {
+    "question_id": "pd-024",
+    "query": "How are hardware lifecycle replacements handled under the IT policy?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199226, Requested 1345. Please try again in 4m6.672s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199226, Requested 1302. Please try again in 3m48.096s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199226, Requested 1181. Please try again in 2m55.823999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199226, Requested 1149. Please try again in 2m42s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 45.479,
+    "rerank_latency_ms": 210.166,
+    "generation_latency_ms": 108.812,
+    "end_to_end_latency_ms": 364.457
+  },
+  {
+    "question_id": "pd-025",
+    "query": "What security tracking measures are applied to monitor digital systems?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199110, Requested 1330. Please try again in 3m10.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-25",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-30",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199109, Requested 1351. Please try again in 3m18.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199109, Requested 1117. Please try again in 1m37.631999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199109, Requested 1208. Please try again in 2m16.944s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 29.596,
+    "rerank_latency_ms": 252.224,
+    "generation_latency_ms": 47557.429,
+    "end_to_end_latency_ms": 47839.249
+  },
+  {
+    "question_id": "pd-026",
+    "query": "What is the minimum attendance requirement to sit for university examinations?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199065, Requested 1377. Please try again in 3m10.944s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-2"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199064, Requested 1333. Please try again in 2m51.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199064, Requested 1182. Please try again in 1m46.271999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199064, Requested 1148. Please try again in 1m31.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 75.558,
+    "rerank_latency_ms": 223.59,
+    "generation_latency_ms": 16477.393,
+    "end_to_end_latency_ms": 16776.541
+  },
+  {
+    "question_id": "pd-027",
+    "query": "How are internal assessment marks computed under the exam policy?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199058, Requested 1344. Please try again in 2m53.664s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-20",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199058, Requested 1301. Please try again in 2m35.088s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199058, Requested 1117. Please try again in 1m15.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199057, Requested 1146. Please try again in 1m27.696s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 39.105,
+    "rerank_latency_ms": 41.022,
+    "generation_latency_ms": 226.164,
+    "end_to_end_latency_ms": 306.291
+  },
+  {
+    "question_id": "pd-028",
+    "query": "What happens if a student misses an internal exam due to medical emergencies?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199052, Requested 1357. Please try again in 2m56.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199052, Requested 1311. Please try again in 2m36.816s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199051, Requested 1184. Please try again in 1m41.52s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199051, Requested 1143. Please try again in 1m23.808s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 31.628,
+    "rerank_latency_ms": 218.924,
+    "generation_latency_ms": 115.619,
+    "end_to_end_latency_ms": 366.171
+  },
+  {
+    "question_id": "pd-029",
+    "query": "What is the penalty for adopting malpractices during examinations?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199046, Requested 1450. Please try again in 3m34.272s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-29",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-5",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-19",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-20"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199045, Requested 1341. Please try again in 2m46.752s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199045, Requested 1119. Please try again in 1m10.848s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199045, Requested 1215. Please try again in 1m52.32s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 46.276,
+    "rerank_latency_ms": 219.307,
+    "generation_latency_ms": 109.146,
+    "end_to_end_latency_ms": 374.728
+  },
+  {
+    "question_id": "pd-030",
+    "query": "Who oversees the secure storage and printing of evaluation sheets?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199040, Requested 1327. Please try again in 2m38.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199039, Requested 1348. Please try again in 2m47.184s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199039, Requested 1117. Please try again in 1m7.391999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199039, Requested 1146. Please try again in 1m19.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 51.988,
+    "rerank_latency_ms": 40.666,
+    "generation_latency_ms": 121.866,
+    "end_to_end_latency_ms": 214.521
+  },
+  {
+    "question_id": "pd-031",
+    "query": "What is the structural ratio configuration of the Mentoring Policy?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199033, Requested 1423. Please try again in 3m16.992s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199033, Requested 1315. Please try again in 2m30.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199033, Requested 1118. Please try again in 1m5.232s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199032, Requested 1210. Please try again in 1m44.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 31.382,
+    "rerank_latency_ms": 211.212,
+    "generation_latency_ms": 105.856,
+    "end_to_end_latency_ms": 348.451
+  },
+  {
+    "question_id": "pd-032",
+    "query": "How frequently must a faculty mentor conduct tracking sessions?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199027, Requested 1361. Please try again in 2m47.616s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-12"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199027, Requested 1319. Please try again in 2m29.472s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": null,
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199535, Requested 1144. Please try again in 4m53.328s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 12.877,
+    "rerank_latency_ms": 35.644,
+    "generation_latency_ms": 109.323,
+    "end_to_end_latency_ms": 157.844
+  },
+  {
+    "question_id": "pd-033",
+    "query": "What eligibility parameters are tracked by the Placement Cell?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199530, Requested 1371. Please try again in 6m29.232s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-16",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-30",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199529, Requested 1265. Please try again in 5m43.008s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199529, Requested 1116. Please try again in 4m38.64s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199529, Requested 699. Please try again in 1m38.496s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 33.865,
+    "rerank_latency_ms": 205.858,
+    "generation_latency_ms": 126.759,
+    "end_to_end_latency_ms": 366.482
+  },
+  {
+    "question_id": "pd-034",
+    "query": "Are internship certificates mandatory for placement registration?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199524, Requested 1312. Please try again in 6m1.152s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-28",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-8",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199523, Requested 1272. Please try again in 5m43.44s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199523, Requested 1178. Please try again in 5m2.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199523, Requested 1141. Please try again in 4m46.848s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 32.23,
+    "rerank_latency_ms": 39.261,
+    "generation_latency_ms": 108.404,
+    "end_to_end_latency_ms": 179.894
+  },
+  {
+    "question_id": "pd-035",
+    "query": "Who coordinates training sessions for soft skill developments?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199517, Requested 2906. Please try again in 17m26.736s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-18",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-14",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-17",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-20"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-35",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-34",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-18",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-16",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-19",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-17",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-14",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-20"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199517, Requested 2929. Please try again in 17m36.672s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199517, Requested 1115. Please try again in 4m33.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199516, Requested 1142. Please try again in 4m44.256s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 42.764,
+    "rerank_latency_ms": 297.726,
+    "generation_latency_ms": 112.567,
+    "end_to_end_latency_ms": 453.057
+  },
+  {
+    "question_id": "pd-036",
+    "query": "What is the focus of the Vincent De Paul assistance scheme?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199511, Requested 1438. Please try again in 6m49.968s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-31",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199511, Requested 1330. Please try again in 6m3.312s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199510, Requested 1182. Please try again in 4m58.944s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199510, Requested 1145. Please try again in 4m42.96s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 33.676,
+    "rerank_latency_ms": 223.806,
+    "generation_latency_ms": 107.852,
+    "end_to_end_latency_ms": 365.334
+  },
+  {
+    "question_id": "pd-037",
+    "query": "How are candidates selected for the Student Assistance Scheme?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199505, Requested 1385. Please try again in 6m24.48s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-7",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3"
+    ],
+    "hit@5": false,
+    "hit@10": false,
+    "precision@5": 0.0,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199505, Requested 1407. Please try again in 6m33.984s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199504, Requested 1116. Please try again in 4m27.839999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199504, Requested 1143. Please try again in 4m39.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 30.693,
+    "rerank_latency_ms": 46.474,
+    "generation_latency_ms": 110.97,
+    "end_to_end_latency_ms": 188.137
+  },
+  {
+    "question_id": "pd-038",
+    "query": "What endowment parameters govern specific academic awards?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199499, Requested 1425. Please try again in 6m39.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-1",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-31",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-27"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199498, Requested 1320. Please try again in 5m53.376s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199498, Requested 1115. Please try again in 4m24.815999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199498, Requested 1207. Please try again in 5m4.56s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 52.374,
+    "rerank_latency_ms": 207.419,
+    "generation_latency_ms": 109.755,
+    "end_to_end_latency_ms": 369.547
+  },
+  {
+    "question_id": "pd-039",
+    "query": "Are student welfare finances externally audited?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-39"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199493, Requested 1338. Please try again in 5m58.991999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-39",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-39",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-14"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199492, Requested 1301. Please try again in 5m42.575999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199492, Requested 1179. Please try again in 4m49.872s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199492, Requested 1146. Please try again in 4m35.616s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 35.725,
+    "rerank_latency_ms": 50.095,
+    "generation_latency_ms": 112.034,
+    "end_to_end_latency_ms": 197.854
+  },
+  {
+    "question_id": "pd-040",
+    "query": "Can a student avail multiple institutional scholarships simultaneously?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199486, Requested 1358. Please try again in 6m4.608s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-36",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-18",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-32",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-38",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-26",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-6",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-7"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199485, Requested 1381. Please try again in 6m14.111999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199485, Requested 1115. Please try again in 4m19.2s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199485, Requested 1209. Please try again in 4m59.808s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 18.574,
+    "rerank_latency_ms": 203.218,
+    "generation_latency_ms": 128.027,
+    "end_to_end_latency_ms": 349.819
+  },
+  {
+    "question_id": "pd-041",
+    "query": "How is plastic and paper waste of the canteen handled according to the policy?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199480, Requested 1277. Please try again in 5m27.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-40",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-0",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199479, Requested 1293. Please try again in 5m33.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199479, Requested 1122. Please try again in 4m19.632s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199479, Requested 1150. Please try again in 4m31.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 34.028,
+    "rerank_latency_ms": 36.771,
+    "generation_latency_ms": 120.056,
+    "end_to_end_latency_ms": 190.856
+  },
+  {
+    "question_id": "pd-042",
+    "query": "Where is the kitchen water from the canteen utilized?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199473, Requested 1340. Please try again in 5m51.216s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-21",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-10"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199473, Requested 1233. Please try again in 5m4.992s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199473, Requested 1117. Please try again in 4m14.88s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199472, Requested 693. Please try again in 1m11.28s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 44.75,
+    "rerank_latency_ms": 297.988,
+    "generation_latency_ms": 123.906,
+    "end_to_end_latency_ms": 466.644
+  },
+  {
+    "question_id": "pd-043",
+    "query": "Who holds the responsibility to prepare the annual budget of the canteen?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199467, Requested 1288. Please try again in 5m26.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-22",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-15"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199467, Requested 1306. Please try again in 5m33.936s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199467, Requested 1120. Please try again in 4m13.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199466, Requested 1139. Please try again in 4m21.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 48.08,
+    "rerank_latency_ms": 38.476,
+    "generation_latency_ms": 112.228,
+    "end_to_end_latency_ms": 198.783
+  },
+  {
+    "question_id": "pd-044",
+    "query": "What happens to the food wastes generated from the canteen?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199461, Requested 1273. Please try again in 5m17.088s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-6",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199461, Requested 1229. Please try again in 4m58.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199460, Requested 1182. Please try again in 4m37.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199460, Requested 1145. Please try again in 4m21.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 23.496,
+    "rerank_latency_ms": 220.903,
+    "generation_latency_ms": 114.321,
+    "end_to_end_latency_ms": 358.721
+  },
+  {
+    "question_id": "pd-045",
+    "query": "Who reviews the canteen expenditures and cash flow, and how often?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-45"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199455, Requested 1341. Please try again in 5m43.872s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-45",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-45",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-9"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199455, Requested 1231. Please try again in 4m56.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199454, Requested 1184. Please try again in 4m35.616s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199453, Requested 1206. Please try again in 4m44.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 55.495,
+    "rerank_latency_ms": 37.837,
+    "generation_latency_ms": 113.408,
+    "end_to_end_latency_ms": 206.741
+  },
+  {
+    "question_id": "pd-046",
+    "query": "What are the allowed payment methods at the college canteen?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199447, Requested 1268. Please try again in 5m8.88s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-46",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-10",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-4",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199447, Requested 1288. Please try again in 5m17.52s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199447, Requested 1118. Please try again in 4m4.079999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199447, Requested 1139. Please try again in 4m13.152s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 44.024,
+    "rerank_latency_ms": 42.068,
+    "generation_latency_ms": 122.588,
+    "end_to_end_latency_ms": 208.68
+  },
+  {
+    "question_id": "pd-047",
+    "query": "How frequently is a stock take performed by the canteen supervisor?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199441, Requested 1354. Please try again in 5m43.44s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-13",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-23"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199441, Requested 1245. Please try again in 4m56.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199441, Requested 1119. Please try again in 4m1.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199441, Requested 1207. Please try again in 4m39.936s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 45.25,
+    "rerank_latency_ms": 43.696,
+    "generation_latency_ms": 115.651,
+    "end_to_end_latency_ms": 204.597
+  },
+  {
+    "question_id": "pd-048",
+    "query": "Who performs the operational audit of the canteen?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199436, Requested 1284. Please try again in 5m11.039999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-24",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-37",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199435, Requested 1244. Please try again in 4m53.328s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199435, Requested 1182. Please try again in 4m26.543999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199434, Requested 1149. Please try again in 4m11.856s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 33.309,
+    "rerank_latency_ms": 30.907,
+    "generation_latency_ms": 135.634,
+    "end_to_end_latency_ms": 199.85
+  },
+  {
+    "question_id": "pd-049",
+    "query": "What happens to the money from the canteen at the close of trading each day?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199429, Requested 1298. Please try again in 5m14.064s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-33",
+      "bd63e218-baf7-4c1b-b46d-0e1104037175-chunk-32"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199429, Requested 1313. Please try again in 5m20.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199428, Requested 1123. Please try again in 3m58.032s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199428, Requested 1214. Please try again in 4m37.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 35.695,
+    "rerank_latency_ms": 220.019,
+    "generation_latency_ms": 116.854,
+    "end_to_end_latency_ms": 372.568
+  },
+  {
+    "question_id": "pd-050",
+    "query": "What system is used to log the financial records of the canteen?",
+    "gold_chunk_ids": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50"
+    ],
+    "mapping_confidence": "verified",
+    "generated_answer": "Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199423, Requested 1304. Please try again in 5m14.064s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "is_context_sufficient": false,
+    "retrieved_chunk_ids_top5": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47"
+    ],
+    "retrieved_chunk_ids_top10": [
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-50",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-3",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-48",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-42",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-44",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-47",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-45",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-43",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-49",
+      "d6e16462-fcb8-45fa-be22-db88ae6ee1d4-markdown-41"
+    ],
+    "hit@5": true,
+    "hit@10": true,
+    "precision@5": 0.2,
+    "faithfulness": 0.0,
+    "faithfulness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199423, Requested 1258. Please try again in 4m54.192s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_relevancy": 0.0,
+    "answer_relevancy_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199422, Requested 1184. Please try again in 4m21.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "answer_correctness": 0.0,
+    "answer_correctness_judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ky5jrppefaqts6kwrm4288rd` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199422, Requested 1150. Please try again in 4m7.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "citation_index_validity": {
+      "is_valid": true,
+      "flagged_issues": {},
+      "validated_indices": []
+    },
+    "citation_support": {
+      "claim_results": [],
+      "n_cited_sentences": 0,
+      "n_supported_sentences": 0,
+      "n_judge_errors": 0
+    },
+    "retrieval_latency_ms": 33.876,
+    "rerank_latency_ms": 35.085,
+    "generation_latency_ms": 120.422,
+    "end_to_end_latency_ms": 189.383
+  }
+]
